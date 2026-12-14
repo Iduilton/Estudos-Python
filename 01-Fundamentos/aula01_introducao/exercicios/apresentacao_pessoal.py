@@ -1,4 +1,4 @@
-print("Nome: Iduilton\nLinguagem: Python")
-
-print("""IDE: Pycharm
-Curso: Fundamento de Programação""")
+print("Nome:", "Iduilton")
+print("Linguagem:", "Python")
+print("IDE:", "PyCharm")
+print("Curso:", "Fundamentos de Programação")
