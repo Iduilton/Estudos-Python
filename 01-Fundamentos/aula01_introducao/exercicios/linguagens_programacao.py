@@ -1,0 +1,1 @@
+print("Java\nPython\nGo\nJavaScript\nRust")
