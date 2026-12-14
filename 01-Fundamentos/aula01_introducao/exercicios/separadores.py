@@ -1,0 +1,5 @@
+print("Java", "Python", "GO", sep=" | ")
+print("Java", "Python", "GO", sep=" - ")
+print("Java", "Python", "GO", sep=", ")
+print("Java", "Python", "GO", sep="/")
+print("Java", "Python", "GO", sep="")
