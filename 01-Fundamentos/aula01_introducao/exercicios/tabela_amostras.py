@@ -1,0 +1,6 @@
+print("Amostra\tResultado")
+print("01\t\t350 ")
+print("02\t\t338 ")
+print("03\t\t420 ")
+print("04\t\t395 ")
+print("05\t\t410 ")
